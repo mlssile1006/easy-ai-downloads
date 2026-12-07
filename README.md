@@ -1,14 +1,26 @@
 # 轻松使用AI
 
+> **我们的 VPN 保证 Claude 可以稳定使用，并且每人都是一个独享的固定 IP，IP 不变，并且支持多设备同 IP。**
+
 让 AI 工具，真正轻松使用。
 
 将常用 AI 工具的下载、安装与使用入口集中在一个界面，按需选择，轻松开始。
 
+![轻松使用AI 软件界面演示](./assets/hero-showcase.gif)
+
+[查看原始 MP4 视频](./assets/hero-showcase-v2.mp4) · [官方网站](https://ezai888.shop/) · [视频使用教程](https://ezai888.shop/tutorials)
+
 ## 下载 Windows 版
 
-**当前版本：2.1.0.81 · 安装包约 24 MB**
+**当前版本：2.1.0.85 · 安装包约 24 MB**
 
-### [⬇ 下载轻松使用AI（Windows）](https://github.com/mlssile1006/easy-ai-downloads/releases/download/v2.1.0.81/easy-ai-2.1.0.81.exe)
+### [⬇ 下载轻松使用AI（Windows）](https://github.com/mlssile1006/easy-ai-downloads/releases/download/v2.1.0.85/easy-ai-2.1.0.85.exe)
+
+## 下载 Android 版
+
+**当前版本：0.1.0-test30 · 安装包约 24 MB**
+
+### [⬇ 下载 Android 版（APK）](https://github.com/mlssile1006/easy-ai-downloads/releases/download/v2.1.0.85/outside-world-test-30.apk)
 
 [查看全部版本](https://github.com/mlssile1006/easy-ai-downloads/releases) · [官方网站](https://ezai888.shop/) · [视频使用教程](https://ezai888.shop/tutorials)
 
@@ -34,16 +46,15 @@
 
 本页提供已正式发布的原始安装包，没有重新打包或修改。
 
-| 项目 | 内容 |
-| --- | --- |
-| 文件名 | `easy-ai-2.1.0.81.exe` |
-| 文件大小 | 23,986,290 字节 |
-| SHA-256 | `418B287B36DA86A95A9EED29FC9AC8E1C5B8843C5EC0A0A8BE47914F0A0C1FA4` |
+| 平台 | 文件名 | 文件大小 | SHA-256 |
+| --- | --- | --- | --- |
+| Windows | `easy-ai-2.1.0.85.exe` | 24,150,642 字节 | `C9408A87FC880CD6343EBC2C339D7CB15BAE6D1A403276ECC59AD8420B92A124` |
+| Android | `outside-world-test-30.apk` | 24,964,884 字节 | `6D037C96E08F5E0ADCF878FF7D9DFE6F0110237DCDE32353087EEF724C1A295E` |
 
 Windows PowerShell 校验示例：
 
 ```powershell
-Get-FileHash -LiteralPath '.\easy-ai-2.1.0.81.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\easy-ai-2.1.0.85.exe' -Algorithm SHA256
 ```
 
 校验结果应与上面的 SHA-256 完全一致；不一致时请勿运行该文件。
