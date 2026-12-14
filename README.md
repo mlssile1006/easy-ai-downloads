@@ -12,15 +12,15 @@
 
 ## 下载 Windows 版
 
-**当前版本：2.1.0.85 · 安装包约 24 MB**
+**当前版本：2.1.0.86 · 安装包约 24 MB**
 
-### [⬇ 下载轻松使用AI（Windows）](https://github.com/mlssile1006/easy-ai-downloads/releases/download/v2.1.0.85/easy-ai-2.1.0.85.exe)
+### [⬇ 下载轻松使用AI（Windows）](https://github.com/mlssile1006/easy-ai-downloads/releases/download/v2.1.0.86/easy-ai-2.1.0.86.exe)
 
 ## 下载 Android 版
 
 **当前版本：0.1.0-test30 · 安装包约 24 MB**
 
-### [⬇ 下载 Android 版（APK）](https://github.com/mlssile1006/easy-ai-downloads/releases/download/v2.1.0.85/outside-world-test-30.apk)
+### [⬇ 下载 Android 版（APK）](https://github.com/mlssile1006/easy-ai-downloads/releases/download/v2.1.0.86/outside-world-test-30.apk)
 
 [查看全部版本](https://github.com/mlssile1006/easy-ai-downloads/releases) · [官方网站](https://ezai888.shop/) · [视频使用教程](https://ezai888.shop/tutorials)
 
@@ -48,13 +48,13 @@
 
 | 平台 | 文件名 | 文件大小 | SHA-256 |
 | --- | --- | --- | --- |
-| Windows | `easy-ai-2.1.0.85.exe` | 24,150,642 字节 | `C9408A87FC880CD6343EBC2C339D7CB15BAE6D1A403276ECC59AD8420B92A124` |
+| Windows | `easy-ai-2.1.0.86.exe` | 24,153,503 字节 | `6B876A45C53221F35EBC3C4A7049133B7255403E34986753EB38AA4A85B13D02` |
 | Android | `outside-world-test-30.apk` | 24,964,884 字节 | `6D037C96E08F5E0ADCF878FF7D9DFE6F0110237DCDE32353087EEF724C1A295E` |
 
 Windows PowerShell 校验示例：
 
 ```powershell
-Get-FileHash -LiteralPath '.\easy-ai-2.1.0.85.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\easy-ai-2.1.0.86.exe' -Algorithm SHA256
 ```
 
 校验结果应与上面的 SHA-256 完全一致；不一致时请勿运行该文件。
